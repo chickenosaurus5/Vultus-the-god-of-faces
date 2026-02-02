@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b61dpg84e7eo8"]
+
+[ext_resource type="Texture2D" uid="uid://cpydsu5mtsrdx" path="res://assets/desert/desertbg.png" id="1_kqg7f"]
+
+[node name="Node2D" type="Node2D" unique_id=1837885870]
+
+[node name="Desertbg" type="Sprite2D" parent="." unique_id=55015156]
+position = Vector2(962.57623, 459.375)
+scale = Vector2(0.5321022, 0.5321021)
+texture = ExtResource("1_kqg7f")

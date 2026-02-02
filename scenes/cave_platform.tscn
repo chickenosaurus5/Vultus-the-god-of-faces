@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://d3rr1h4pcdew8"]
+
+[ext_resource type="Texture2D" uid="uid://bf8pm5u4jf8m8" path="res://assets/blueForest/MediumSizedBlueLongPlatform.png" id="1_kv8es"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s337l"]
+size = Vector2(1320, 249)
+
+[node name="cavePlatform" type="StaticBody2D" unique_id=1961627440]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1112754816]
+position = Vector2(21, 39)
+texture = ExtResource("1_kv8es")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=802560781]
+position = Vector2(0, -17.5)
+shape = SubResource("RectangleShape2D_s337l")

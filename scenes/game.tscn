@@ -1,0 +1,232 @@
+[gd_scene format=3 uid="uid://dysmllovjga74"]
+
+[ext_resource type="Texture2D" uid="uid://b5wip0bbglxqf" path="res://assets/blueForest/Background.png" id="1_p57ef"]
+[ext_resource type="PackedScene" uid="uid://bgxvioxf4dh5u" path="res://scenes/player.tscn" id="1_uwrxv"]
+[ext_resource type="Texture2D" uid="uid://nwqi5ut4x24h" path="res://assets/blueForest/TallBlueRock.png" id="2_kvpfn"]
+[ext_resource type="Texture2D" uid="uid://g8d5v1s2ccfr" path="res://assets/blueForest/CaveBackgroundV1.png" id="2_trtic"]
+[ext_resource type="Texture2D" uid="uid://8kgblm0fvbu0" path="res://assets/blueForest/background_trees.png" id="2_u5sy4"]
+[ext_resource type="Texture2D" uid="uid://clov70npe2yqs" path="res://assets/blueForest/RocksThatRock.png" id="3_dinhu"]
+[ext_resource type="Texture2D" uid="uid://s733oopmuem3" path="res://assets/blueForest/BlueTreeOnTree.png" id="4_gee14"]
+[ext_resource type="Texture2D" uid="uid://dw3k4gtgab1ye" path="res://assets/blueForest/rockWithLetters.png" id="5_gee14"]
+[ext_resource type="PackedScene" uid="uid://dybwlw7ahwwwd" path="res://scenes/forest_top_ground.tscn" id="7_gee14"]
+[ext_resource type="PackedScene" uid="uid://de4kib3todlhl" path="res://scenes/green_wall.tscn" id="9_0tnpc"]
+[ext_resource type="Texture2D" uid="uid://cgesh4n8fejgy" path="res://assets/blueForest/tree3.png" id="9_vtaks"]
+[ext_resource type="PackedScene" uid="uid://d3rr1h4pcdew8" path="res://scenes/cave_platform.tscn" id="10_vtaks"]
+[ext_resource type="PackedScene" uid="uid://cttqks8fuqt3h" path="res://scenes/chinka.tscn" id="14_ir15t"]
+[ext_resource type="Texture2D" uid="uid://dxxdgf66gy256" path="res://assets/blueForest/liana.png" id="14_trtic"]
+[ext_resource type="PackedScene" uid="uid://yau71vko25c4" path="res://scenes/enemy_stoper.tscn" id="15_ir15t"]
+[ext_resource type="PackedScene" uid="uid://dhc7rmhp56ioq" path="res://scenes/orangeMask.tscn" id="17_rysoc"]
+[ext_resource type="PackedScene" uid="uid://jcf0wver1i08" path="res://scenes/forest_door.tscn" id="18_ssvqc"]
+[ext_resource type="Texture2D" uid="uid://doto2v0gpxpfn" path="res://scenes/cover-page.png" id="19_5newe"]
+[ext_resource type="PackedScene" uid="uid://l6fdrm0p0t0q" path="res://scenes/dali.tscn" id="19_264po"]
+[ext_resource type="Texture2D" uid="uid://da1w4scyrqvvk" path="res://scenes/exit_hover.png" id="20_37s47"]
+[ext_resource type="Texture2D" uid="uid://ch43eoxa31lta" path="res://scenes/play_regular.png" id="21_bt5mj"]
+
+[node name="game" type="Node2D" unique_id=1502310174]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1106982229]
+position = Vector2(44, -325.00003)
+scale = Vector2(5, 5)
+texture = ExtResource("1_p57ef")
+
+[node name="CaveBackgroundV1" type="Sprite2D" parent="." unique_id=536229410]
+self_modulate = Color(0.1882353, 0.18431373, 0.34509805, 1)
+position = Vector2(237, 840)
+texture = ExtResource("2_trtic")
+
+[node name="CaveBackgroundV2" type="Sprite2D" parent="." unique_id=1349964249]
+self_modulate = Color(0.1882353, 0.18431373, 0.34509805, 1)
+position = Vector2(522, 1960)
+scale = Vector2(1.6568056, 1.3845)
+texture = ExtResource("2_trtic")
+
+[node name="BackgroundTrees3" type="Sprite2D" parent="." unique_id=416872790]
+modulate = Color(1, 0.6784314, 0.6745098, 0.3137255)
+position = Vector2(1769, -149)
+texture = ExtResource("2_u5sy4")
+
+[node name="TallBlueRock2" type="Sprite2D" parent="." unique_id=1019011310]
+position = Vector2(-1179, 1459)
+rotation = 2.9880037
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("2_kvpfn")
+
+[node name="TallBlueRock3" type="Sprite2D" parent="." unique_id=1701163739]
+position = Vector2(1635.0001, 1173)
+rotation = 2.9880037
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("2_kvpfn")
+
+[node name="RocksThatRock" type="Sprite2D" parent="." unique_id=716150780]
+position = Vector2(-594.00006, 1104)
+rotation = 0.076794505
+scale = Vector2(0.29999998, 0.29999998)
+texture = ExtResource("3_dinhu")
+
+[node name="BackgroundTrees2" type="Sprite2D" parent="." unique_id=1448634405]
+self_modulate = Color(1, 1, 1, 0.3137255)
+position = Vector2(-1871, -409)
+texture = ExtResource("2_u5sy4")
+
+[node name="BackgroundTrees" type="Sprite2D" parent="." unique_id=847415382]
+self_modulate = Color(1, 1, 1, 0.3137255)
+position = Vector2(205, -550)
+texture = ExtResource("2_u5sy4")
+
+[node name="BlueTreeOnTree" type="Sprite2D" parent="." unique_id=368113174]
+position = Vector2(1209, -434)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("4_gee14")
+
+[node name="RockWithLetters" type="Sprite2D" parent="." unique_id=148658217]
+position = Vector2(825, -51)
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("5_gee14")
+
+[node name="cavePlatform9" parent="." unique_id=1961627440 instance=ExtResource("10_vtaks")]
+position = Vector2(2606, 2663)
+
+[node name="forestDoor" parent="." unique_id=89858945 instance=ExtResource("18_ssvqc")]
+position = Vector2(2100, 2393)
+collision_mask = 64
+
+[node name="player" parent="." unique_id=1418095176 instance=ExtResource("1_uwrxv")]
+position = Vector2(-1362, 3)
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=239945599]
+position = Vector2(8, -114)
+offset = Vector2(0, -100)
+zoom = Vector2(1.5, 1.5)
+position_smoothing_speed = 10.0
+
+[node name="chinka" parent="." unique_id=177398794 instance=ExtResource("14_ir15t")]
+position = Vector2(959, -98)
+
+[node name="chinka2" parent="." unique_id=1467795096 instance=ExtResource("14_ir15t")]
+position = Vector2(1051, -81)
+
+[node name="forestTopGround" parent="." unique_id=1642151374 instance=ExtResource("7_gee14")]
+position = Vector2(-5, 253)
+
+[node name="BlueTreeOnTree2" type="Sprite2D" parent="." unique_id=763060984]
+position = Vector2(415.00003, -371.00003)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("4_gee14")
+flip_h = true
+
+[node name="GreenWall" parent="." unique_id=792159171 instance=ExtResource("9_0tnpc")]
+position = Vector2(-2290, 208)
+
+[node name="GreenWall2" parent="." unique_id=466578504 instance=ExtResource("9_0tnpc")]
+position = Vector2(2610, -102)
+
+[node name="GreenWall3" parent="." unique_id=955550229 instance=ExtResource("9_0tnpc")]
+position = Vector2(-489, 349)
+scale = Vector2(0.5, 0.5)
+
+[node name="RocksThatRock2" type="Sprite2D" parent="." unique_id=621209203]
+position = Vector2(314, 453.99997)
+rotation = 2.9496064
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_dinhu")
+
+[node name="Tree3" type="Sprite2D" parent="." unique_id=948510898]
+modulate = Color(0.14509805, 0.6509804, 0.34509805, 1)
+self_modulate = Color(1, 0.5372549, 1, 1)
+position = Vector2(-471, -514)
+texture = ExtResource("9_vtaks")
+
+[node name="cavePlatform" parent="." unique_id=1045910571 instance=ExtResource("10_vtaks")]
+position = Vector2(1069, 1230)
+
+[node name="cavePlatform2" parent="." unique_id=1603477555 instance=ExtResource("10_vtaks")]
+position = Vector2(-661, 1274)
+
+[node name="cavePlatform3" parent="." unique_id=770098813 instance=ExtResource("10_vtaks")]
+position = Vector2(-1328, 1278)
+
+[node name="RocksThatRock3" type="Sprite2D" parent="." unique_id=1931048026]
+position = Vector2(1029.0001, 469)
+rotation = 3.1415927
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_dinhu")
+
+[node name="RocksThatRock4" type="Sprite2D" parent="." unique_id=118187049]
+position = Vector2(-144.00002, 649)
+rotation = 3.1415927
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_dinhu")
+
+[node name="Liana" type="Sprite2D" parent="." unique_id=694184721]
+position = Vector2(-561, 728)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("14_trtic")
+
+[node name="Liana2" type="Sprite2D" parent="." unique_id=1714194605]
+position = Vector2(123, 584)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("14_trtic")
+
+[node name="GreenWall4" parent="." unique_id=955023538 instance=ExtResource("9_0tnpc")]
+position = Vector2(-2317, 1106)
+
+[node name="GreenWall5" parent="." unique_id=1675463528 instance=ExtResource("9_0tnpc")]
+position = Vector2(2579, 1226)
+
+[node name="cavePlatform4" parent="." unique_id=2064122616 instance=ExtResource("10_vtaks")]
+position = Vector2(115, 1237)
+scale = Vector2(0.1, 0.1)
+
+[node name="cavePlatform5" parent="." unique_id=922292202 instance=ExtResource("10_vtaks")]
+position = Vector2(225, 1358)
+scale = Vector2(0.1, 0.1)
+
+[node name="enemyStoper" parent="." unique_id=125124628 instance=ExtResource("15_ir15t")]
+position = Vector2(1291, -124)
+
+[node name="orangeMask" parent="." unique_id=2136346449 instance=ExtResource("17_rysoc")]
+position = Vector2(-1122, -75)
+
+[node name="cavePlatform6" parent="." unique_id=333863495 instance=ExtResource("10_vtaks")]
+position = Vector2(-314, 2734)
+
+[node name="cavePlatform7" parent="." unique_id=778100672 instance=ExtResource("10_vtaks")]
+position = Vector2(970, 2733)
+
+[node name="cavePlatform8" parent="." unique_id=1341520865 instance=ExtResource("10_vtaks")]
+position = Vector2(1662, 2733)
+
+[node name="GreenWall6" parent="." unique_id=1509304904 instance=ExtResource("9_0tnpc")]
+position = Vector2(-1681, 2562)
+
+[node name="forestTopGround2" parent="." unique_id=2062780956 instance=ExtResource("7_gee14")]
+position = Vector2(3294, 2003)
+
+[node name="forestTopGround3" parent="." unique_id=1252729513 instance=ExtResource("7_gee14")]
+position = Vector2(3700, 2414)
+
+[node name="dali" parent="." unique_id=898291549 instance=ExtResource("19_264po")]
+position = Vector2(804, 2423)
+
+[node name="chinka3" parent="." unique_id=2032392677 instance=ExtResource("14_ir15t")]
+position = Vector2(1220, 2512)
+
+[node name="chinka4" parent="." unique_id=903471563 instance=ExtResource("14_ir15t")]
+position = Vector2(383, 2516)
+
+[node name="enemyStoper2" parent="." unique_id=935094637 instance=ExtResource("15_ir15t")]
+position = Vector2(1774, 2378)
+
+[node name="CoverPage" type="Sprite2D" parent="." unique_id=704476731]
+position = Vector2(6625, 1112)
+texture = ExtResource("19_5newe")
+
+[node name="ExitHover" type="Sprite2D" parent="." unique_id=831687519]
+position = Vector2(6092, 1296)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("20_37s47")
+
+[node name="PlayRegular" type="Sprite2D" parent="." unique_id=1566374052]
+position = Vector2(6104, 1167)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("21_bt5mj")

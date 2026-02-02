@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cg74nvabhrija"]
+
+[ext_resource type="Script" uid="uid://cg84e5g2u8acs" path="res://scripts/testmask.gd" id="1_lxwrh"]
+[ext_resource type="Texture2D" uid="uid://cyev7tjbrltfd" path="res://assets/active.png" id="2_lxwrh"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lxwrh"]
+radius = 13.0
+height = 36.0
+
+[node name="greenMask" type="Area2D" unique_id=1534127616]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_lxwrh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=109889152]
+position = Vector2(0, -0.49999785)
+scale = Vector2(0.10718439, 0.107231915)
+texture = ExtResource("2_lxwrh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1304042862]
+shape = SubResource("CapsuleShape2D_lxwrh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

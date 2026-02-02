@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dvqtrhbam5b3n"]
+
+[ext_resource type="Texture2D" uid="uid://b06kv57ni0s7v" path="res://assets/desert/karirotated.png" id="1_goppb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xu7gq"]
+size = Vector2(116, 255.5)
+
+[node name="doorrotated" type="StaticBody2D" unique_id=2131271045]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=12876873]
+position = Vector2(-1.0000153, 2.0000305)
+scale = Vector2(0.66835994, 0.66836)
+texture = ExtResource("1_goppb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=948736733]
+position = Vector2(-88, 81.25)
+shape = SubResource("RectangleShape2D_xu7gq")

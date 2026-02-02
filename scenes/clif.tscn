@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c2m8jdvgwc50q"]
+
+[ext_resource type="Texture2D" uid="uid://c1kryj11p8rgl" path="res://assets/desert/smallblock.png" id="1_tmc0a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oqlsu"]
+size = Vector2(616, 531)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1104864305]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=677193354]
+position = Vector2(408, 148)
+scale = Vector2(1.1560233, 1.1560233)
+texture = ExtResource("1_tmc0a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=57278740]
+position = Vector2(420, 312.5)
+shape = SubResource("RectangleShape2D_oqlsu")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://de4kib3todlhl"]
+
+[ext_resource type="Texture2D" uid="uid://cy3w0tgaqvllv" path="res://assets/blueForest/BlueThickGround.png" id="1_4nv64"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gtucs"]
+size = Vector2(1644, 1470)
+
+[node name="GreenWall" type="StaticBody2D" unique_id=792159171]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1030684566]
+texture = ExtResource("1_4nv64")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=630394181]
+position = Vector2(-35, -138)
+shape = SubResource("RectangleShape2D_gtucs")

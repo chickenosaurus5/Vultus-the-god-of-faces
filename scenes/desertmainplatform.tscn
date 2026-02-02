@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cd8mxscgxom1l"]
+
+[ext_resource type="Texture2D" uid="uid://d0xqy6bte3at7" path="res://assets/desert/longblock.png" id="1_q6sap"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sqvt8"]
+size = Vector2(1249, 194)
+
+[node name="mainplatform" type="StaticBody2D" unique_id=1694787865]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1547525772]
+self_modulate = Color(0.8352941, 0.8156863, 0.039215688, 1)
+position = Vector2(607.375, 580.75)
+scale = Vector2(1.1553707, 1.0967078)
+texture = ExtResource("1_q6sap")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1013820109]
+position = Vector2(589.5, 593)
+shape = SubResource("RectangleShape2D_sqvt8")

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://jcf0wver1i08"]
+
+[ext_resource type="Texture2D" uid="uid://dlykf4pcglxef" path="res://assets/kari-lurji.png" id="1_qrucc"]
+[ext_resource type="Script" uid="uid://jxfdj21f828d" path="res://scripts/sceneChanger.gd" id="2_a8pns"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a8pns"]
+size = Vector2(113, 277.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o0sx4"]
+size = Vector2(265, 361)
+
+[node name="forestDoor" type="StaticBody2D" unique_id=89858945]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=942560800]
+texture = ExtResource("1_qrucc")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1791880594]
+collision_layer = 0
+collision_mask = 4096
+script = ExtResource("2_a8pns")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1342083136]
+position = Vector2(-139, 53.75)
+shape = SubResource("RectangleShape2D_a8pns")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=879329915]
+position = Vector2(11, 22)
+shape = SubResource("RectangleShape2D_o0sx4")
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
+[connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dybwlw7ahwwwd"]
+
+[ext_resource type="Texture2D" uid="uid://b0hietydavdmb" path="res://assets/blueForest/BlueLongGround.png" id="1_vck2s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ubm4e"]
+size = Vector2(2817, 339)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_boqit"]
+size = Vector2(2688, 132.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0uooy"]
+size = Vector2(822, 123)
+
+[node name="forestTopGround" type="StaticBody2D" unique_id=1642151374]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1676128508]
+texture = ExtResource("1_vck2s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1213480455]
+position = Vector2(-76, -88)
+shape = SubResource("RectangleShape2D_ubm4e")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1822272969]
+position = Vector2(-99, 159.75)
+shape = SubResource("RectangleShape2D_boqit")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1613202686]
+position = Vector2(-271, 257.5)
+shape = SubResource("RectangleShape2D_0uooy")

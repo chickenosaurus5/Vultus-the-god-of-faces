@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dlyosijasv8tc"]
+
+[ext_resource type="Texture2D" uid="uid://bdmompvdajax3" path="res://assets/blueForest/lessThickerPlatform.png" id="1_g16uo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g16uo"]
+size = Vector2(350.5, 143)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2wbpq"]
+size = Vector2(304, 134)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j1lku"]
+size = Vector2(107, 118.5)
+
+[node name="airPlat1" type="StaticBody2D" unique_id=1643775814]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=414209335]
+self_modulate = Color(1, 0.56078434, 1, 1)
+position = Vector2(-64, -10)
+scale = Vector2(0.3, 0.301)
+texture = ExtResource("1_g16uo")
+region_rect = Rect2(280.4657, 0, 1173.1904, 641.19086)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=976614020]
+position = Vector2(-41, 2)
+shape = SubResource("RectangleShape2D_g16uo")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=744335090]
+position = Vector2(-44, 57)
+shape = SubResource("RectangleShape2D_2wbpq")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1476417730]
+position = Vector2(-39.5, 153)
+shape = SubResource("RectangleShape2D_j1lku")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://148bjl4i535o"]
+
+[ext_resource type="Texture2D" uid="uid://cixgfi8tdl5sk" path="res://assets/desert/mediumblock.png" id="1_cuskf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qxqy0"]
+size = Vector2(357, 119)
+
+[node name="flyingplatform" type="StaticBody2D" unique_id=1417246095]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1388256155]
+texture = ExtResource("1_cuskf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1074086098]
+position = Vector2(-16.5, -8.5)
+shape = SubResource("RectangleShape2D_qxqy0")

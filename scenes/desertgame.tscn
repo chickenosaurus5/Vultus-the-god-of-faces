@@ -1,0 +1,193 @@
+[gd_scene format=3 uid="uid://dysmllovjga74"]
+
+[ext_resource type="Texture2D" uid="uid://drp6mxmfbjpgw" path="res://assets/desert/desertbgrotate.png" id="1_u5sy4"]
+[ext_resource type="PackedScene" uid="uid://bgxvioxf4dh5u" path="res://scenes/player.tscn" id="1_uwrxv"]
+[ext_resource type="Texture2D" uid="uid://cpydsu5mtsrdx" path="res://assets/desert/desertbg.png" id="1_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://cd8mxscgxom1l" path="res://scenes/desertmainplatform.tscn" id="3_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://c3huobhjb7st6" path="res://scenes/block.tscn" id="4_iywne"]
+[ext_resource type="PackedScene" uid="uid://ccy5wuh706nur" path="res://scenes/door.tscn" id="4_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://c2m8jdvgwc50q" path="res://scenes/clif.tscn" id="6_p57ef"]
+[ext_resource type="PackedScene" uid="uid://148bjl4i535o" path="res://scenes/flyingplatform.tscn" id="8_gee14"]
+[ext_resource type="Texture2D" uid="uid://1vqbxpbv0d7c" path="res://assets/desert/1handcactus.png" id="9_rysoc"]
+[ext_resource type="Texture2D" uid="uid://fommpf4dg845" path="res://assets/desert/3handcactus.png" id="9_vtaks"]
+[ext_resource type="Texture2D" uid="uid://dnre2yvj8bm83" path="res://assets/desert/2handcactus.png" id="10_kvpfn"]
+[ext_resource type="Texture2D" uid="uid://dw656hccv5kov" path="res://assets/desert/bush.png" id="11_kvpfn"]
+[ext_resource type="Texture2D" uid="uid://cw4usnsfutoy" path="res://assets/desert/scull.png" id="12_dinhu"]
+[ext_resource type="Texture2D" uid="uid://ba4a76k6ro8hb" path="res://assets/desert/smallcactus.png" id="13_kvuet"]
+[ext_resource type="Texture2D" uid="uid://7q1b0757nwro" path="res://assets/desert/verticalrock.png" id="14_ca42v"]
+[ext_resource type="Texture2D" uid="uid://bs5jh6cx2ryap" path="res://assets/desert/idkrok.png" id="15_rysoc"]
+[ext_resource type="Texture2D" uid="uid://d0ro865dqidvj" path="res://assets/desert/cactuswithachild.png" id="16_ca42v"]
+[ext_resource type="PackedScene" uid="uid://bbqynx20kn6e0" path="res://scenes/barbale.tscn" id="18_ssvqc"]
+[ext_resource type="PackedScene" uid="uid://dvqtrhbam5b3n" path="res://scenes/doorrotated.tscn" id="19_264po"]
+[ext_resource type="PackedScene" uid="uid://nr2jt7km1a7o" path="res://scenes/qaji.tscn" id="20_1kice"]
+
+[node name="game" type="Node2D" unique_id=1502310174]
+
+[node name="Desertbgrotate" type="Sprite2D" parent="." unique_id=1954883873]
+position = Vector2(2080, -856)
+texture = ExtResource("1_u5sy4")
+
+[node name="Desertbg2" type="Sprite2D" parent="." unique_id=572177580]
+position = Vector2(2078, -2873)
+rotation = 3.1415927
+texture = ExtResource("1_yqjtg")
+
+[node name="Desertbg3" type="Sprite2D" parent="." unique_id=287900894]
+position = Vector2(6927, -856)
+texture = ExtResource("1_yqjtg")
+
+[node name="Desertbg" type="Sprite2D" parent="." unique_id=1189971325]
+position = Vector2(-2765, -856)
+texture = ExtResource("1_yqjtg")
+
+[node name="3Handcactus" type="Sprite2D" parent="." unique_id=869236760]
+modulate = Color(0.37254903, 0.3764706, 0.38039216, 1)
+position = Vector2(-1866, -48)
+scale = Vector2(0.38092297, 0.38092294)
+texture = ExtResource("9_vtaks")
+
+[node name="desertmainplatform4" parent="." unique_id=1694787865 instance=ExtResource("3_lnu2h")]
+position = Vector2(-4213, -418)
+
+[node name="desertmainplatform2" parent="." unique_id=1861286923 instance=ExtResource("3_lnu2h")]
+position = Vector2(-3066, -418)
+
+[node name="StaticBody2D2" parent="." unique_id=35920938 instance=ExtResource("4_iywne")]
+position = Vector2(-3141, -489)
+
+[node name="StaticBody2D" parent="." unique_id=1698927216 instance=ExtResource("4_iywne")]
+position = Vector2(-2976, -486)
+
+[node name="StaticBody2D4" parent="." unique_id=75823568 instance=ExtResource("4_iywne")]
+position = Vector2(-3172, -140)
+
+[node name="StaticBody2D3" parent="." unique_id=1960944709 instance=ExtResource("4_iywne")]
+position = Vector2(-3038, -138)
+
+[node name="StaticBody2D6" parent="." unique_id=1104864305 instance=ExtResource("6_p57ef")]
+modulate = Color(0.76862746, 0.7882353, 0.6313726, 1)
+position = Vector2(3939, -1405)
+scale = Vector2(3, 3)
+
+[node name="door" parent="." unique_id=610996009 instance=ExtResource("4_lbhrr")]
+position = Vector2(-2871, -120)
+
+[node name="Cactuswithachild" type="Sprite2D" parent="." unique_id=842048439]
+modulate = Color(1, 1, 1, 0.6901961)
+position = Vector2(253, -11)
+scale = Vector2(0.47435898, 0.47435895)
+texture = ExtResource("16_ca42v")
+
+[node name="Idkrok" type="Sprite2D" parent="." unique_id=110625290]
+modulate = Color(1, 1, 1, 0.7529412)
+position = Vector2(-857, -6)
+texture = ExtResource("15_rysoc")
+
+[node name="1Handcactus" type="Sprite2D" parent="." unique_id=1787849330]
+modulate = Color(1, 1, 1, 0.6156863)
+position = Vector2(3638.9998, -46.000004)
+scale = Vector2(0.7618454, 0.7618454)
+texture = ExtResource("9_rysoc")
+
+[node name="desertmainplatform6" parent="." unique_id=2060896049 instance=ExtResource("3_lnu2h")]
+position = Vector2(3355, -358)
+
+[node name="Bush2" type="Sprite2D" parent="." unique_id=318795144]
+position = Vector2(2612.0002, 70)
+scale = Vector2(0.61666673, 0.678808)
+texture = ExtResource("11_kvpfn")
+
+[node name="Bush3" type="Sprite2D" parent="." unique_id=1177736059]
+position = Vector2(3924.0002, 15)
+scale = Vector2(1.0944036, 1.3260821)
+texture = ExtResource("11_kvpfn")
+
+[node name="doorrotated" parent="." unique_id=2131271045 instance=ExtResource("19_264po")]
+position = Vector2(4415, -67)
+
+[node name="desertmainplatform" parent="." unique_id=181613514 instance=ExtResource("3_lnu2h")]
+position = Vector2(-1984, -418)
+
+[node name="flyingplatform9" parent="." unique_id=2063795788 instance=ExtResource("8_gee14")]
+position = Vector2(382, -1085)
+
+[node name="desertmainplatform5" parent="." unique_id=402026279 instance=ExtResource("3_lnu2h")]
+position = Vector2(2135, -358)
+
+[node name="desertmainplatform3" parent="." unique_id=1209640337 instance=ExtResource("3_lnu2h")]
+position = Vector2(-884, -418)
+
+[node name="StaticBody2D5" parent="." unique_id=716573236 instance=ExtResource("6_p57ef")]
+modulate = Color(0.76862746, 0.7882353, 0.6313726, 1)
+position = Vector2(-15, -1395)
+scale = Vector2(3, 3)
+
+[node name="flyingplatform2" parent="." unique_id=1417246095 instance=ExtResource("8_gee14")]
+position = Vector2(-69, -34)
+
+[node name="flyingplatform5" parent="." unique_id=1180877557 instance=ExtResource("8_gee14")]
+position = Vector2(-1716, -552)
+
+[node name="flyingplatform4" parent="." unique_id=474514079 instance=ExtResource("8_gee14")]
+position = Vector2(-1618, -437)
+
+[node name="flyingplatform6" parent="." unique_id=1567166042 instance=ExtResource("8_gee14")]
+position = Vector2(-1066, -687)
+
+[node name="flyingplatform3" parent="." unique_id=2072411664 instance=ExtResource("8_gee14")]
+position = Vector2(-1484, -325)
+
+[node name="flyingplatform" parent="." unique_id=1422504905 instance=ExtResource("8_gee14")]
+position = Vector2(-795, -200)
+
+[node name="flyingplatform8" parent="." unique_id=1172678087 instance=ExtResource("8_gee14")]
+position = Vector2(-498, -813)
+
+[node name="flyingplatform7" parent="." unique_id=2098302470 instance=ExtResource("8_gee14")]
+position = Vector2(57, -965)
+
+[node name="player" parent="." unique_id=1418095176 instance=ExtResource("1_uwrxv")]
+position = Vector2(-2620, 113)
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=1348582807]
+position = Vector2(8, -114)
+offset = Vector2(0, -100)
+zoom = Vector2(1.5, 1.5)
+position_smoothing_speed = 10.0
+
+[node name="2Handcactus" type="Sprite2D" parent="." unique_id=131696321]
+modulate = Color(0.37254903, 0.3764706, 0.38039216, 1)
+self_modulate = Color(1, 1, 1, 0.8745098)
+position = Vector2(-2146, -73)
+texture = ExtResource("10_kvpfn")
+
+[node name="Bush" type="Sprite2D" parent="." unique_id=1630606560]
+position = Vector2(-3038, 99)
+texture = ExtResource("11_kvpfn")
+
+[node name="Scull" type="Sprite2D" parent="." unique_id=1444625738]
+position = Vector2(-1278, 79)
+scale = Vector2(0.28195488, 0.28195488)
+texture = ExtResource("12_dinhu")
+
+[node name="Smallcactus" type="Sprite2D" parent="." unique_id=1314866502]
+modulate = Color(0.627451, 0.6313726, 0.63529414, 1)
+position = Vector2(-1875.4375, -646.30225)
+scale = Vector2(0.2451065, 0.2451065)
+texture = ExtResource("13_kvuet")
+
+[node name="Scull2" type="Sprite2D" parent="." unique_id=1655177301]
+position = Vector2(-1846.0001, -630.00006)
+scale = Vector2(0.1383431, 0.123517826)
+texture = ExtResource("12_dinhu")
+
+[node name="Verticalrock" type="Sprite2D" parent="." unique_id=2083734146]
+position = Vector2(-1370, 38)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("14_ca42v")
+
+[node name="CharacterBody2D" parent="." unique_id=555576580 instance=ExtResource("18_ssvqc")]
+position = Vector2(3801, 23)
+
+[node name="qaji" parent="." unique_id=1808100930 instance=ExtResource("20_1kice")]
+position = Vector2(-2216, -819)

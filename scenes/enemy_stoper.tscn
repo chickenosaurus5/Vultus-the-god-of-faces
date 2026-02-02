@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://yau71vko25c4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7qvcj"]
+size = Vector2(20, 572)
+
+[node name="enemyStoper" type="StaticBody2D" unique_id=125124628]
+collision_layer = 8
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=375013191]
+shape = SubResource("RectangleShape2D_7qvcj")
